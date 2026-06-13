@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — Всі товари</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-area">
+                <i class="fa-solid fa-bars burger-menu"></i>
+                <span class="logo">TechStore</span>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Пошук товарів...">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            </div>
+
+            <div class="user-actions">
+                <a href="#" class="action-btn"><i class="fa-regular fa-user"></i></a>
+                <button class="action-btn cart-toggle" id="cartBtn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="categories-nav">
+        <div class="container tags-container" id="categoriesContainer">
+            <button class="tag active" data-category="all">Всі товари</button>
+            <button class="tag" data-category="electronics">Електроніка</button>
+            <button class="tag" data-category="appliances">Побутова техніка</button>
+            <button class="tag" data-category="kitchen">Для кухні</button>
+        </div>
+    </nav>
+
+    <main class="main-content container">
+        <div class="page-title-zone">
+            <h1 id="pageTitle">Всі товари</h1>
+            <p class="products-count">Знайдено товарів: <span id="productsCount">0</span></p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            </div>
+    </main>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Кошик</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart-msg">Кошик порожній</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Всього:</span>
+                <span id="cartTotalSum">0 грн</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Оформити замовлення</button>
+        </div>
+    </div>
+    <div class="backdrop" id="backdrop"></div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <span class="logo">TechStore</span>
+                <p class="footer-desc">Ваш надійний провідник у світ сучасної техніки та гаджетів. Найкращі ціни та офіційна гарантія.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакти</h4>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-phone"></i> +38 (044) 123-45-67</li>
+                    <li><i class="fa-solid fa-envelope"></i> support@techstore.ua</li>
+                    <li><i class="fa-solid fa-location-dot"></i> м. Київ, просп. Берестейський, 56</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Ми в соцмережах</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Підписка на знижки</h4>
+                <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Дякуємо за підписку!');">
+                    <input type="email" placeholder="Ваш Email" required>
+                    <button type="submit">ОК</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechStore. Всі права захищені.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
